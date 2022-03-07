@@ -1,0 +1,3847 @@
+  "EnemyGroup": {
+    "Entries": [
+      {
+        "StageNo": 110,
+        "SpotId": 814,
+        "RecommendLevel": 63
+      },
+      {
+        "StageNo": 110,
+        "SpotId": 735,
+        "RecommendLevel": 61
+      },
+      {
+        "StageNo": 110,
+        "SpotId": 683,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 110,
+        "SpotId": 736,
+        "RecommendLevel": 62
+      },
+      {
+        "StageNo": 111,
+        "SpotId": 684,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 112,
+        "SpotId": 685,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 120,
+        "SpotId": 765,
+        "RecommendLevel": 72
+      },
+      {
+        "StageNo": 120,
+        "SpotId": 771,
+        "RecommendLevel": 77
+      },
+      {
+        "StageNo": 120,
+        "SpotId": 744,
+        "RecommendLevel": 70
+      },
+      {
+        "StageNo": 120,
+        "SpotId": 739,
+        "RecommendLevel": 70
+      },
+      {
+        "StageNo": 121,
+        "SpotId": 743,
+        "RecommendLevel": 70
+      },
+      {
+        "StageNo": 121,
+        "SpotId": 754,
+        "RecommendLevel": 72
+      },
+      {
+        "StageNo": 121,
+        "SpotId": 758,
+        "RecommendLevel": 77
+      },
+      {
+        "StageNo": 121,
+        "SpotId": 757,
+        "RecommendLevel": 76
+      },
+      {
+        "StageNo": 121,
+        "SpotId": 756,
+        "RecommendLevel": 75
+      },
+      {
+        "StageNo": 121,
+        "SpotId": 755,
+        "RecommendLevel": 73
+      },
+      {
+        "StageNo": 121,
+        "SpotId": 753,
+        "RecommendLevel": 70
+      },
+      {
+        "StageNo": 122,
+        "SpotId": 790,
+        "RecommendLevel": 76
+      },
+      {
+        "StageNo": 122,
+        "SpotId": 795,
+        "RecommendLevel": 78
+      },
+      {
+        "StageNo": 122,
+        "SpotId": 746,
+        "RecommendLevel": 72
+      },
+      {
+        "StageNo": 122,
+        "SpotId": 792,
+        "RecommendLevel": 76
+      },
+      {
+        "StageNo": 123,
+        "SpotId": 779,
+        "RecommendLevel": 77
+      },
+      {
+        "StageNo": 123,
+        "SpotId": 781,
+        "RecommendLevel": 1
+      },
+      {
+        "StageNo": 123,
+        "SpotId": 780,
+        "RecommendLevel": 1
+      },
+      {
+        "StageNo": 123,
+        "SpotId": 745,
+        "RecommendLevel": 71
+      },
+      {
+        "StageNo": 123,
+        "SpotId": 775,
+        "RecommendLevel": 72
+      },
+      {
+        "StageNo": 123,
+        "SpotId": 777,
+        "RecommendLevel": 73
+      },
+      {
+        "StageNo": 200,
+        "SpotId": 450,
+        "RecommendLevel": 1
+      },
+      {
+        "StageNo": 315,
+        "SpotId": 575,
+        "RecommendLevel": 33
+      },
+      {
+        "StageNo": 341,
+        "SpotId": 592,
+        "RecommendLevel": 35
+      },
+      {
+        "StageNo": 342,
+        "SpotId": 582,
+        "RecommendLevel": 4
+      },
+      {
+        "StageNo": 343,
+        "SpotId": 588,
+        "RecommendLevel": 28
+      },
+      {
+        "StageNo": 344,
+        "SpotId": 589,
+        "RecommendLevel": 29
+      },
+      {
+        "StageNo": 345,
+        "SpotId": 605,
+        "RecommendLevel": 48
+      },
+      {
+        "StageNo": 350,
+        "SpotId": 585,
+        "RecommendLevel": 14
+      },
+      {
+        "StageNo": 351,
+        "SpotId": 586,
+        "RecommendLevel": 19
+      },
+      {
+        "StageNo": 354,
+        "SpotId": 526,
+        "RecommendLevel": 47
+      },
+      {
+        "StageNo": 355,
+        "SpotId": 581,
+        "RecommendLevel": 14
+      },
+      {
+        "StageNo": 356,
+        "SpotId": 599,
+        "RecommendLevel": 37
+      },
+      {
+        "StageNo": 357,
+        "SpotId": 600,
+        "RecommendLevel": 38
+      },
+      {
+        "StageNo": 373,
+        "SpotId": 576,
+        "RecommendLevel": 30
+      },
+      {
+        "StageNo": 400,
+        "SpotId": 471,
+        "RecommendLevel": 10
+      },
+      {
+        "StageNo": 401,
+        "SpotId": 472,
+        "RecommendLevel": 17
+      },
+      {
+        "StageNo": 402,
+        "SpotId": 730,
+        "RecommendLevel": 65
+      },
+      {
+        "StageNo": 402,
+        "SpotId": 473,
+        "RecommendLevel": 44
+      },
+      {
+        "StageNo": 403,
+        "SpotId": 474,
+        "RecommendLevel": 35
+      },
+      {
+        "StageNo": 404,
+        "SpotId": 475,
+        "RecommendLevel": 42
+      },
+      {
+        "StageNo": 406,
+        "SpotId": 476,
+        "RecommendLevel": 28
+      },
+      {
+        "StageNo": 406,
+        "SpotId": 721,
+        "RecommendLevel": 63
+      },
+      {
+        "StageNo": 408,
+        "SpotId": 478,
+        "RecommendLevel": 38
+      },
+      {
+        "StageNo": 410,
+        "SpotId": 610,
+        "RecommendLevel": 51
+      },
+      {
+        "StageNo": 410,
+        "SpotId": 611,
+        "RecommendLevel": 57
+      },
+      {
+        "StageNo": 410,
+        "SpotId": 480,
+        "RecommendLevel": 50
+      },
+      {
+        "StageNo": 410,
+        "SpotId": 667,
+        "RecommendLevel": 50
+      },
+      {
+        "StageNo": 411,
+        "SpotId": 481,
+        "RecommendLevel": 49
+      },
+      {
+        "StageNo": 412,
+        "SpotId": 482,
+        "RecommendLevel": 6
+      },
+      {
+        "StageNo": 413,
+        "SpotId": 652,
+        "RecommendLevel": 18
+      },
+      {
+        "StageNo": 413,
+        "SpotId": 485,
+        "RecommendLevel": 18
+      },
+      {
+        "StageNo": 414,
+        "SpotId": 483,
+        "RecommendLevel": 21
+      },
+      {
+        "StageNo": 415,
+        "SpotId": 484,
+        "RecommendLevel": 46
+      },
+      {
+        "StageNo": 418,
+        "SpotId": 668,
+        "RecommendLevel": 52
+      },
+      {
+        "StageNo": 418,
+        "SpotId": 480,
+        "RecommendLevel": 50
+      },
+      {
+        "StageNo": 418,
+        "SpotId": 612,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 432,
+        "SpotId": 787,
+        "RecommendLevel": 72
+      },
+      {
+        "StageNo": 432,
+        "SpotId": 788,
+        "RecommendLevel": 73
+      },
+      {
+        "StageNo": 500,
+        "SpotId": 486,
+        "RecommendLevel": 13
+      },
+      {
+        "StageNo": 502,
+        "SpotId": 579,
+        "RecommendLevel": 18
+      },
+      {
+        "StageNo": 503,
+        "SpotId": 541,
+        "RecommendLevel": 10
+      },
+      {
+        "StageNo": 504,
+        "SpotId": 542,
+        "RecommendLevel": 38
+      },
+      {
+        "StageNo": 505,
+        "SpotId": 492,
+        "RecommendLevel": 38
+      },
+      {
+        "StageNo": 506,
+        "SpotId": 598,
+        "RecommendLevel": 40
+      },
+      {
+        "StageNo": 507,
+        "SpotId": 500,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 508,
+        "SpotId": 543,
+        "RecommendLevel": 48
+      },
+      {
+        "StageNo": 509,
+        "SpotId": 544,
+        "RecommendLevel": 50
+      },
+      {
+        "StageNo": 510,
+        "SpotId": 456,
+        "RecommendLevel": 19
+      },
+      {
+        "StageNo": 511,
+        "SpotId": 545,
+        "RecommendLevel": 27
+      },
+      {
+        "StageNo": 512,
+        "SpotId": 546,
+        "RecommendLevel": 41
+      },
+      {
+        "StageNo": 513,
+        "SpotId": 547,
+        "RecommendLevel": 33
+      },
+      {
+        "StageNo": 514,
+        "SpotId": 548,
+        "RecommendLevel": 33
+      },
+      {
+        "StageNo": 515,
+        "SpotId": 549,
+        "RecommendLevel": 31
+      },
+      {
+        "StageNo": 516,
+        "SpotId": 550,
+        "RecommendLevel": 23
+      },
+      {
+        "StageNo": 517,
+        "SpotId": 551,
+        "RecommendLevel": 35
+      },
+      {
+        "StageNo": 518,
+        "SpotId": 552,
+        "RecommendLevel": 26
+      },
+      {
+        "StageNo": 519,
+        "SpotId": 491,
+        "RecommendLevel": 24
+      },
+      {
+        "StageNo": 523,
+        "SpotId": 523,
+        "RecommendLevel": 44
+      },
+      {
+        "StageNo": 524,
+        "SpotId": 495,
+        "RecommendLevel": 45
+      },
+      {
+        "StageNo": 525,
+        "SpotId": 557,
+        "RecommendLevel": 35
+      },
+      {
+        "StageNo": 526,
+        "SpotId": 613,
+        "RecommendLevel": 42
+      },
+      {
+        "StageNo": 526,
+        "SpotId": 558,
+        "RecommendLevel": 38
+      },
+      {
+        "StageNo": 527,
+        "SpotId": 493,
+        "RecommendLevel": 40
+      },
+      {
+        "StageNo": 528,
+        "SpotId": 559,
+        "RecommendLevel": 41
+      },
+      {
+        "StageNo": 529,
+        "SpotId": 560,
+        "RecommendLevel": 42
+      },
+      {
+        "StageNo": 533,
+        "SpotId": 607,
+        "RecommendLevel": 42
+      },
+      {
+        "StageNo": 535,
+        "SpotId": 562,
+        "RecommendLevel": 36
+      },
+      {
+        "StageNo": 538,
+        "SpotId": 563,
+        "RecommendLevel": 43
+      },
+      {
+        "StageNo": 539,
+        "SpotId": 564,
+        "RecommendLevel": 39
+      },
+      {
+        "StageNo": 541,
+        "SpotId": 583,
+        "RecommendLevel": 5
+      },
+      {
+        "StageNo": 545,
+        "SpotId": 602,
+        "RecommendLevel": 44
+      },
+      {
+        "StageNo": 546,
+        "SpotId": 669,
+        "RecommendLevel": 46
+      },
+      {
+        "StageNo": 548,
+        "SpotId": 717,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 548,
+        "SpotId": 522,
+        "RecommendLevel": 12
+      },
+      {
+        "StageNo": 549,
+        "SpotId": 580,
+        "RecommendLevel": 6
+      },
+      {
+        "StageNo": 550,
+        "SpotId": 569,
+        "RecommendLevel": 3
+      },
+      {
+        "StageNo": 551,
+        "SpotId": 570,
+        "RecommendLevel": 32
+      },
+      {
+        "StageNo": 552,
+        "SpotId": 571,
+        "RecommendLevel": 33
+      },
+      {
+        "StageNo": 553,
+        "SpotId": 572,
+        "RecommendLevel": 30
+      },
+      {
+        "StageNo": 565,
+        "SpotId": 825,
+        "RecommendLevel": 59
+      },
+      {
+        "StageNo": 573,
+        "SpotId": 517,
+        "RecommendLevel": 16
+      },
+      {
+        "StageNo": 574,
+        "SpotId": 601,
+        "RecommendLevel": 45
+      },
+      {
+        "StageNo": 577,
+        "SpotId": 689,
+        "RecommendLevel": 57
+      },
+      {
+        "StageNo": 580,
+        "SpotId": 608,
+        "RecommendLevel": 52
+      },
+      {
+        "StageNo": 581,
+        "SpotId": 496,
+        "RecommendLevel": 45
+      },
+      {
+        "StageNo": 582,
+        "SpotId": 565,
+        "RecommendLevel": 35
+      },
+      {
+        "StageNo": 583,
+        "SpotId": 566,
+        "RecommendLevel": 21
+      },
+      {
+        "StageNo": 584,
+        "SpotId": 489,
+        "RecommendLevel": 20
+      },
+      {
+        "StageNo": 585,
+        "SpotId": 591,
+        "RecommendLevel": 30
+      },
+      {
+        "StageNo": 586,
+        "SpotId": 497,
+        "RecommendLevel": 44
+      },
+      {
+        "StageNo": 587,
+        "SpotId": 567,
+        "RecommendLevel": 50
+      },
+      {
+        "StageNo": 588,
+        "SpotId": 499,
+        "RecommendLevel": 53
+      },
+      {
+        "StageNo": 589,
+        "SpotId": 595,
+        "RecommendLevel": 43
+      },
+      {
+        "StageNo": 590,
+        "SpotId": 553,
+        "RecommendLevel": 32
+      },
+      {
+        "StageNo": 591,
+        "SpotId": 554,
+        "RecommendLevel": 16
+      },
+      {
+        "StageNo": 592,
+        "SpotId": 555,
+        "RecommendLevel": 5
+      },
+      {
+        "StageNo": 601,
+        "SpotId": 577,
+        "RecommendLevel": 47
+      },
+      {
+        "StageNo": 621,
+        "SpotId": 501,
+        "RecommendLevel": 51
+      },
+      {
+        "StageNo": 622,
+        "SpotId": 664,
+        "RecommendLevel": 50
+      },
+      {
+        "StageNo": 623,
+        "SpotId": 502,
+        "RecommendLevel": 53
+      },
+      {
+        "StageNo": 700,
+        "SpotId": 561,
+        "RecommendLevel": 41
+      },
+      {
+        "StageNo": 701,
+        "SpotId": 494,
+        "RecommendLevel": 43
+      },
+      {
+        "StageNo": 710,
+        "SpotId": 568,
+        "RecommendLevel": 48
+      },
+      {
+        "StageNo": 720,
+        "SpotId": 590,
+        "RecommendLevel": 30
+      },
+      {
+        "StageNo": 721,
+        "SpotId": 663,
+        "RecommendLevel": 28
+      },
+      {
+        "StageNo": 722,
+        "SpotId": 596,
+        "RecommendLevel": 40
+      },
+      {
+        "StageNo": 723,
+        "SpotId": 604,
+        "RecommendLevel": 48
+      },
+      {
+        "StageNo": 730,
+        "SpotId": 498,
+        "RecommendLevel": 45
+      },
+      {
+        "StageNo": 731,
+        "SpotId": 487,
+        "RecommendLevel": 28
+      },
+      {
+        "StageNo": 732,
+        "SpotId": 488,
+        "RecommendLevel": 30
+      },
+      {
+        "StageNo": 800,
+        "SpotId": 704,
+        "RecommendLevel": 57
+      },
+      {
+        "StageNo": 801,
+        "SpotId": 687,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 802,
+        "SpotId": 706,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 803,
+        "SpotId": 710,
+        "RecommendLevel": 68
+      },
+      {
+        "StageNo": 804,
+        "SpotId": 708,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 805,
+        "SpotId": 709,
+        "RecommendLevel": 65
+      },
+      {
+        "StageNo": 806,
+        "SpotId": 714,
+        "RecommendLevel": 68
+      },
+      {
+        "StageNo": 807,
+        "SpotId": 713,
+        "RecommendLevel": 65
+      },
+      {
+        "StageNo": 808,
+        "SpotId": 712,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 809,
+        "SpotId": 693,
+        "RecommendLevel": 63
+      },
+      {
+        "StageNo": 810,
+        "SpotId": 798,
+        "RecommendLevel": 74
+      },
+      {
+        "StageNo": 811,
+        "SpotId": 763,
+        "RecommendLevel": 71
+      },
+      {
+        "StageNo": 812,
+        "SpotId": 761,
+        "RecommendLevel": 70
+      },
+      {
+        "StageNo": 813,
+        "SpotId": 749,
+        "RecommendLevel": 70
+      },
+      {
+        "StageNo": 813,
+        "SpotId": 752,
+        "RecommendLevel": 71
+      },
+      {
+        "StageNo": 815,
+        "SpotId": 751,
+        "RecommendLevel": 72
+      },
+      {
+        "StageNo": 816,
+        "SpotId": 774,
+        "RecommendLevel": 72
+      },
+      {
+        "StageNo": 817,
+        "SpotId": 778,
+        "RecommendLevel": 74
+      },
+      {
+        "StageNo": 820,
+        "SpotId": 675,
+        "RecommendLevel": 66
+      },
+      {
+        "StageNo": 821,
+        "SpotId": 705,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 822,
+        "SpotId": 707,
+        "RecommendLevel": 63
+      },
+      {
+        "StageNo": 823,
+        "SpotId": 696,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 824,
+        "SpotId": 690,
+        "RecommendLevel": 60
+      },
+      {
+        "StageNo": 825,
+        "SpotId": 703,
+        "RecommendLevel": 65
+      },
+      {
+        "StageNo": 826,
+        "SpotId": 762,
+        "RecommendLevel": 70
+      },
+      {
+        "StageNo": 827,
+        "SpotId": 768,
+        "RecommendLevel": 73
+      },
+      {
+        "StageNo": 828,
+        "SpotId": 793,
+        "RecommendLevel": 77
+      },
+      {
+        "StageNo": 829,
+        "SpotId": 794,
+        "RecommendLevel": 78
+      },
+      {
+        "StageNo": 832,
+        "SpotId": 823,
+        "RecommendLevel": 70
+      },
+      {
+        "StageNo": 840,
+        "SpotId": 700,
+        "RecommendLevel": 70
+      },
+      {
+        "StageNo": 842,
+        "SpotId": 711,
+        "RecommendLevel": 63
+      },
+      {
+        "StageNo": 842,
+        "SpotId": 698,
+        "RecommendLevel": 68
+      },
+      {
+        "StageNo": 843,
+        "SpotId": 702,
+        "RecommendLevel": 68
+      },
+      {
+        "StageNo": 844,
+        "SpotId": 750,
+        "RecommendLevel": 71
+      },
+      {
+        "StageNo": 850,
+        "SpotId": 692,
+        "RecommendLevel": 63
+      },
+      {
+        "StageNo": 851,
+        "SpotId": 697,
+        "RecommendLevel": 68
+      },
+      {
+        "StageNo": 860,
+        "SpotId": 760,
+        "RecommendLevel": 70
+      },
+      {
+        "StageNo": 861,
+        "SpotId": 769,
+        "RecommendLevel": 74
+      },
+      {
+        "StageNo": 862,
+        "SpotId": 789,
+        "RecommendLevel": 74
+      },
+      {
+        "StageNo": 863,
+        "SpotId": 797,
+        "RecommendLevel": 79
+      },
+      {
+        "StageNo": 864,
+        "SpotId": 791,
+        "RecommendLevel": 76
+      },
+      {
+        "StageNo": 865,
+        "SpotId": 786,
+        "RecommendLevel": 72
+      },
+      {
+        "StageNo": 870,
+        "SpotId": 691,
+        "RecommendLevel": 70
+      },
+      {
+        "StageNo": 871,
+        "SpotId": 694,
+        "RecommendLevel": 63
+      },
+      {
+        "StageNo": 872,
+        "SpotId": 701,
+        "RecommendLevel": 65
+      },
+      {
+        "StageNo": 901,
+        "SpotId": 766,
+        "RecommendLevel": 71
+      },
+      {
+        "StageNo": 902,
+        "SpotId": 767,
+        "RecommendLevel": 72
+      },
+      {
+        "StageNo": 904,
+        "SpotId": 785,
+        "RecommendLevel": 79
+      },
+      {
+        "StageNo": 905,
+        "SpotId": 784,
+        "RecommendLevel": 77
+      },
+      {
+        "StageNo": 911,
+        "SpotId": 759,
+        "RecommendLevel": 70
+      },
+      {
+        "StageNo": 912,
+        "SpotId": 773,
+        "RecommendLevel": 78
+      },
+      {
+        "StageNo": 950,
+        "SpotId": 776,
+        "RecommendLevel": 73
+      },
+      {
+        "StageNo": 951,
+        "SpotId": 782,
+        "RecommendLevel": 76
+      },
+      {
+        "StageNo": 952,
+        "SpotId": 783,
+        "RecommendLevel": 78
+      }
+    ],
+    "FilePath": null
+  },
+  "EnemyGroup": {
+    "Entries": [
+      {
+        "mEnemyGroupId": 1,
+        "mMsgIndex": 0,
+        "mEmList": [
+          65792
+        ]
+      },
+      {
+        "mEnemyGroupId": 2,
+        "mMsgIndex": 1,
+        "mEmList": [
+          65793,
+          544784,
+          544785,
+          544786,
+          544787,
+          544788,
+          544789,
+          544790,
+          544791,
+          544792,
+          544793
+        ]
+      },
+      {
+        "mEnemyGroupId": 3,
+        "mMsgIndex": 2,
+        "mEmList": [
+          65794
+        ]
+      },
+      {
+        "mEnemyGroupId": 4,
+        "mMsgIndex": 3,
+        "mEmList": [
+          65795,
+          65797
+        ]
+      },
+      {
+        "mEnemyGroupId": 5,
+        "mMsgIndex": 4,
+        "mEmList": [
+          65796
+        ]
+      },
+      {
+        "mEnemyGroupId": 6,
+        "mMsgIndex": 5,
+        "mEmList": [
+          65808
+        ]
+      },
+      {
+        "mEnemyGroupId": 7,
+        "mMsgIndex": 6,
+        "mEmList": [
+          65809
+        ]
+      },
+      {
+        "mEnemyGroupId": 8,
+        "mMsgIndex": 7,
+        "mEmList": [
+          65810,
+          65812
+        ]
+      },
+      {
+        "mEnemyGroupId": 9,
+        "mMsgIndex": 8,
+        "mEmList": [
+          65811
+        ]
+      },
+      {
+        "mEnemyGroupId": 10,
+        "mMsgIndex": 9,
+        "mEmList": [
+          88144
+        ]
+      },
+      {
+        "mEnemyGroupId": 11,
+        "mMsgIndex": 10,
+        "mEmList": [
+          88128
+        ]
+      },
+      {
+        "mEnemyGroupId": 12,
+        "mMsgIndex": 11,
+        "mEmList": [
+          88112
+        ]
+      },
+      {
+        "mEnemyGroupId": 13,
+        "mMsgIndex": 12,
+        "mEmList": [
+          88096,
+          544772
+        ]
+      },
+      {
+        "mEnemyGroupId": 14,
+        "mMsgIndex": 13,
+        "mEmList": [
+          88080
+        ]
+      },
+      {
+        "mEnemyGroupId": 15,
+        "mMsgIndex": 14,
+        "mEmList": [
+          88064,
+          544768,
+          544769,
+          544770,
+          544771
+        ]
+      },
+      {
+        "mEnemyGroupId": 16,
+        "mMsgIndex": 15,
+        "mEmList": [
+          67840
+        ]
+      },
+      {
+        "mEnemyGroupId": 17,
+        "mMsgIndex": 16,
+        "mEmList": [
+          67841
+        ]
+      },
+      {
+        "mEnemyGroupId": 18,
+        "mMsgIndex": 17,
+        "mEmList": [
+          67856
+        ]
+      },
+      {
+        "mEnemyGroupId": 19,
+        "mMsgIndex": 18,
+        "mEmList": [
+          67843
+        ]
+      },
+      {
+        "mEnemyGroupId": 20,
+        "mMsgIndex": 19,
+        "mEmList": [
+          67842
+        ]
+      },
+      {
+        "mEnemyGroupId": 21,
+        "mMsgIndex": 20,
+        "mEmList": [
+          87825
+        ]
+      },
+      {
+        "mEnemyGroupId": 22,
+        "mMsgIndex": 21,
+        "mEmList": [
+          87824
+        ]
+      },
+      {
+        "mEnemyGroupId": 23,
+        "mMsgIndex": 22,
+        "mEmList": [
+          87817,
+          461104
+        ]
+      },
+      {
+        "mEnemyGroupId": 24,
+        "mMsgIndex": 23,
+        "mEmList": [
+          87816,
+          461088
+        ]
+      },
+      {
+        "mEnemyGroupId": 25,
+        "mMsgIndex": 24,
+        "mEmList": [
+          87815,
+          461120
+        ]
+      },
+      {
+        "mEnemyGroupId": 26,
+        "mMsgIndex": 25,
+        "mEmList": [
+          87809,
+          461072
+        ]
+      },
+      {
+        "mEnemyGroupId": 27,
+        "mMsgIndex": 26,
+        "mEmList": [
+          87808,
+          461056
+        ]
+      },
+      {
+        "mEnemyGroupId": 180,
+        "mMsgIndex": 27,
+        "mEmList": [
+          66056
+        ]
+      },
+      {
+        "mEnemyGroupId": 28,
+        "mMsgIndex": 28,
+        "mEmList": [
+          66055
+        ]
+      },
+      {
+        "mEnemyGroupId": 29,
+        "mMsgIndex": 29,
+        "mEmList": [
+          66054
+        ]
+      },
+      {
+        "mEnemyGroupId": 30,
+        "mMsgIndex": 30,
+        "mEmList": [
+          66053
+        ]
+      },
+      {
+        "mEnemyGroupId": 31,
+        "mMsgIndex": 31,
+        "mEmList": [
+          66049
+        ]
+      },
+      {
+        "mEnemyGroupId": 32,
+        "mMsgIndex": 32,
+        "mEmList": [
+          66048
+        ]
+      },
+      {
+        "mEnemyGroupId": 33,
+        "mMsgIndex": 33,
+        "mEmList": [
+          66322
+        ]
+      },
+      {
+        "mEnemyGroupId": 34,
+        "mMsgIndex": 34,
+        "mEmList": [
+          66321
+        ]
+      },
+      {
+        "mEnemyGroupId": 35,
+        "mMsgIndex": 35,
+        "mEmList": [
+          66320
+        ]
+      },
+      {
+        "mEnemyGroupId": 36,
+        "mMsgIndex": 36,
+        "mEmList": [
+          66313,
+          479537,
+          479536
+        ]
+      },
+      {
+        "mEnemyGroupId": 37,
+        "mMsgIndex": 37,
+        "mEmList": [
+          66312,
+          479520,
+          479521
+        ]
+      },
+      {
+        "mEnemyGroupId": 38,
+        "mMsgIndex": 38,
+        "mEmList": [
+          66306
+        ]
+      },
+      {
+        "mEnemyGroupId": 39,
+        "mMsgIndex": 39,
+        "mEmList": [
+          66305
+        ]
+      },
+      {
+        "mEnemyGroupId": 40,
+        "mMsgIndex": 40,
+        "mEmList": [
+          66304
+        ]
+      },
+      {
+        "mEnemyGroupId": 41,
+        "mMsgIndex": 41,
+        "mEmList": [
+          66656
+        ]
+      },
+      {
+        "mEnemyGroupId": 42,
+        "mMsgIndex": 42,
+        "mEmList": [
+          66640
+        ]
+      },
+      {
+        "mEnemyGroupId": 43,
+        "mMsgIndex": 43,
+        "mEmList": [
+          66577
+        ]
+      },
+      {
+        "mEnemyGroupId": 44,
+        "mMsgIndex": 44,
+        "mEmList": [
+          66576
+        ]
+      },
+      {
+        "mEnemyGroupId": 45,
+        "mMsgIndex": 45,
+        "mEmList": [
+          66561
+        ]
+      },
+      {
+        "mEnemyGroupId": 46,
+        "mMsgIndex": 46,
+        "mEmList": [
+          66560
+        ]
+      },
+      {
+        "mEnemyGroupId": 47,
+        "mMsgIndex": 47,
+        "mEmList": [
+          66834
+        ]
+      },
+      {
+        "mEnemyGroupId": 48,
+        "mMsgIndex": 48,
+        "mEmList": [
+          66833
+        ]
+      },
+      {
+        "mEnemyGroupId": 49,
+        "mMsgIndex": 49,
+        "mEmList": [
+          66832
+        ]
+      },
+      {
+        "mEnemyGroupId": 50,
+        "mMsgIndex": 50,
+        "mEmList": [
+          66825
+        ]
+      },
+      {
+        "mEnemyGroupId": 51,
+        "mMsgIndex": 51,
+        "mEmList": [
+          66820
+        ]
+      },
+      {
+        "mEnemyGroupId": 52,
+        "mMsgIndex": 52,
+        "mEmList": [
+          66819
+        ]
+      },
+      {
+        "mEnemyGroupId": 53,
+        "mMsgIndex": 53,
+        "mEmList": [
+          66818
+        ]
+      },
+      {
+        "mEnemyGroupId": 54,
+        "mMsgIndex": 54,
+        "mEmList": [
+          66817,
+          66816
+        ]
+      },
+      {
+        "mEnemyGroupId": 55,
+        "mMsgIndex": 55,
+        "mEmList": [
+          67079
+        ]
+      },
+      {
+        "mEnemyGroupId": 56,
+        "mMsgIndex": 56,
+        "mEmList": [
+          67078
+        ]
+      },
+      {
+        "mEnemyGroupId": 57,
+        "mMsgIndex": 57,
+        "mEmList": [
+          67073
+        ]
+      },
+      {
+        "mEnemyGroupId": 58,
+        "mMsgIndex": 58,
+        "mEmList": [
+          67072
+        ]
+      },
+      {
+        "mEnemyGroupId": 59,
+        "mMsgIndex": 59,
+        "mEmList": []
+      },
+      {
+        "mEnemyGroupId": 60,
+        "mMsgIndex": 60,
+        "mEmList": [
+          69684
+        ]
+      },
+      {
+        "mEnemyGroupId": 61,
+        "mMsgIndex": 61,
+        "mEmList": [
+          69683
+        ]
+      },
+      {
+        "mEnemyGroupId": 62,
+        "mMsgIndex": 62,
+        "mEmList": [
+          69682
+        ]
+      },
+      {
+        "mEnemyGroupId": 63,
+        "mMsgIndex": 63,
+        "mEmList": [
+          69681
+        ]
+      },
+      {
+        "mEnemyGroupId": 64,
+        "mMsgIndex": 64,
+        "mEmList": [
+          69680
+        ]
+      },
+      {
+        "mEnemyGroupId": 65,
+        "mMsgIndex": 65,
+        "mEmList": [
+          69665
+        ]
+      },
+      {
+        "mEnemyGroupId": 66,
+        "mMsgIndex": 66,
+        "mEmList": [
+          69648
+        ]
+      },
+      {
+        "mEnemyGroupId": 67,
+        "mMsgIndex": 67,
+        "mEmList": [
+          69632
+        ]
+      },
+      {
+        "mEnemyGroupId": 68,
+        "mMsgIndex": 68,
+        "mEmList": [
+          67600
+        ]
+      },
+      {
+        "mEnemyGroupId": 69,
+        "mMsgIndex": 69,
+        "mEmList": [
+          67584
+        ]
+      },
+      {
+        "mEnemyGroupId": 70,
+        "mMsgIndex": 70,
+        "mEmList": [
+          86016,
+          86017,
+          545040,
+          545041,
+          545042,
+          545043,
+          545044,
+          86020
+        ]
+      },
+      {
+        "mEnemyGroupId": 71,
+        "mMsgIndex": 71,
+        "mEmList": [
+          86081,
+          459792
+        ]
+      },
+      {
+        "mEnemyGroupId": 72,
+        "mMsgIndex": 72,
+        "mEmList": [
+          86080
+        ]
+      },
+      {
+        "mEnemyGroupId": 73,
+        "mMsgIndex": 73,
+        "mEmList": [
+          86065
+        ]
+      },
+      {
+        "mEnemyGroupId": 74,
+        "mMsgIndex": 74,
+        "mEmList": [
+          86064,
+          524800,
+          460048
+        ]
+      },
+      {
+        "mEnemyGroupId": 75,
+        "mMsgIndex": 75,
+        "mEmList": [
+          86048,
+          458817,
+          458818
+        ]
+      },
+      {
+        "mEnemyGroupId": 76,
+        "mMsgIndex": 76,
+        "mEmList": [
+          86019,
+          86018
+        ]
+      },
+      {
+        "mEnemyGroupId": 77,
+        "mMsgIndex": 77,
+        "mEmList": [
+          86531
+        ]
+      },
+      {
+        "mEnemyGroupId": 78,
+        "mMsgIndex": 78,
+        "mEmList": [
+          86530,
+          460816
+        ]
+      },
+      {
+        "mEnemyGroupId": 79,
+        "mMsgIndex": 79,
+        "mEmList": [
+          86528,
+          460800
+        ]
+      },
+      {
+        "mEnemyGroupId": 80,
+        "mMsgIndex": 80,
+        "mEmList": [
+          86276
+        ]
+      },
+      {
+        "mEnemyGroupId": 81,
+        "mMsgIndex": 81,
+        "mEmList": [
+          86275
+        ]
+      },
+      {
+        "mEnemyGroupId": 82,
+        "mMsgIndex": 82,
+        "mEmList": [
+          86274
+        ]
+      },
+      {
+        "mEnemyGroupId": 83,
+        "mMsgIndex": 83,
+        "mEmList": [
+          86272
+        ]
+      },
+      {
+        "mEnemyGroupId": 84,
+        "mMsgIndex": 84,
+        "mEmList": [
+          86784,
+          460288
+        ]
+      },
+      {
+        "mEnemyGroupId": 85,
+        "mMsgIndex": 85,
+        "mEmList": [
+          86785
+        ]
+      },
+      {
+        "mEnemyGroupId": 86,
+        "mMsgIndex": 86,
+        "mEmList": [
+          86789
+        ]
+      },
+      {
+        "mEnemyGroupId": 87,
+        "mMsgIndex": 87,
+        "mEmList": [
+          86788
+        ]
+      },
+      {
+        "mEnemyGroupId": 88,
+        "mMsgIndex": 88,
+        "mEmList": [
+          86787,
+          460304
+        ]
+      },
+      {
+        "mEnemyGroupId": 89,
+        "mMsgIndex": 89,
+        "mEmList": [
+          86786,
+          460544
+        ]
+      },
+      {
+        "mEnemyGroupId": 90,
+        "mMsgIndex": 90,
+        "mEmList": [
+          87072
+        ]
+      },
+      {
+        "mEnemyGroupId": 91,
+        "mMsgIndex": 91,
+        "mEmList": [
+          87059
+        ]
+      },
+      {
+        "mEnemyGroupId": 92,
+        "mMsgIndex": 92,
+        "mEmList": [
+          87058
+        ]
+      },
+      {
+        "mEnemyGroupId": 93,
+        "mMsgIndex": 93,
+        "mEmList": [
+          87057
+        ]
+      },
+      {
+        "mEnemyGroupId": 94,
+        "mMsgIndex": 94,
+        "mEmList": [
+          87056
+        ]
+      },
+      {
+        "mEnemyGroupId": 95,
+        "mMsgIndex": 95,
+        "mEmList": [
+          87300
+        ]
+      },
+      {
+        "mEnemyGroupId": 96,
+        "mMsgIndex": 96,
+        "mEmList": [
+          87299,
+          459264
+        ]
+      },
+      {
+        "mEnemyGroupId": 97,
+        "mMsgIndex": 97,
+        "mEmList": [
+          87298
+        ]
+      },
+      {
+        "mEnemyGroupId": 98,
+        "mMsgIndex": 98,
+        "mEmList": [
+          87296
+        ]
+      },
+      {
+        "mEnemyGroupId": 99,
+        "mMsgIndex": 99,
+        "mEmList": [
+          87557
+        ]
+      },
+      {
+        "mEnemyGroupId": 100,
+        "mMsgIndex": 100,
+        "mEmList": [
+          87556
+        ]
+      },
+      {
+        "mEnemyGroupId": 101,
+        "mMsgIndex": 101,
+        "mEmList": [
+          87552,
+          481024
+        ]
+      },
+      {
+        "mEnemyGroupId": 102,
+        "mMsgIndex": 102,
+        "mEmList": [
+          135170,
+          524544
+        ]
+      },
+      {
+        "mEnemyGroupId": 103,
+        "mMsgIndex": 103,
+        "mEmList": [
+          135169,
+          524288,
+          463104
+        ]
+      },
+      {
+        "mEnemyGroupId": 104,
+        "mMsgIndex": 104,
+        "mEmList": [
+          135168
+        ]
+      },
+      {
+        "mEnemyGroupId": 105,
+        "mMsgIndex": 105,
+        "mEmList": [
+          132352,
+          69697
+        ]
+      },
+      {
+        "mEnemyGroupId": 106,
+        "mMsgIndex": 106,
+        "mEmList": [
+          132098,
+          525056,
+          463616
+        ]
+      },
+      {
+        "mEnemyGroupId": 107,
+        "mMsgIndex": 107,
+        "mEmList": [
+          100352
+        ]
+      },
+      {
+        "mEnemyGroupId": 108,
+        "mMsgIndex": 108,
+        "mEmList": [
+          99841,
+          99843
+        ]
+      },
+      {
+        "mEnemyGroupId": 109,
+        "mMsgIndex": 109,
+        "mEmList": [
+          99840
+        ]
+      },
+      {
+        "mEnemyGroupId": 110,
+        "mMsgIndex": 110,
+        "mEmList": [
+          99329
+        ]
+      },
+      {
+        "mEnemyGroupId": 111,
+        "mMsgIndex": 111,
+        "mEmList": [
+          99072
+        ]
+      },
+      {
+        "mEnemyGroupId": 112,
+        "mMsgIndex": 112,
+        "mEmList": [
+          98817
+        ]
+      },
+      {
+        "mEnemyGroupId": 113,
+        "mMsgIndex": 113,
+        "mEmList": [
+          98816
+        ]
+      },
+      {
+        "mEnemyGroupId": 114,
+        "mMsgIndex": 114,
+        "mEmList": [
+          98304
+        ]
+      },
+      {
+        "mEnemyGroupId": 115,
+        "mMsgIndex": 115,
+        "mEmList": [
+          66323
+        ]
+      },
+      {
+        "mEnemyGroupId": 116,
+        "mMsgIndex": 116,
+        "mEmList": [
+          69921
+        ]
+      },
+      {
+        "mEnemyGroupId": 117,
+        "mMsgIndex": 117,
+        "mEmList": [
+          69696
+        ]
+      },
+      {
+        "mEnemyGroupId": 118,
+        "mMsgIndex": 118,
+        "mEmList": [
+          69698
+        ]
+      },
+      {
+        "mEnemyGroupId": 119,
+        "mMsgIndex": 119,
+        "mEmList": [
+          69712
+        ]
+      },
+      {
+        "mEnemyGroupId": 120,
+        "mMsgIndex": 120,
+        "mEmList": [
+          69713
+        ]
+      },
+      {
+        "mEnemyGroupId": 121,
+        "mMsgIndex": 121,
+        "mEmList": [
+          69714
+        ]
+      },
+      {
+        "mEnemyGroupId": 122,
+        "mMsgIndex": 122,
+        "mEmList": [
+          69715
+        ]
+      },
+      {
+        "mEnemyGroupId": 123,
+        "mMsgIndex": 123,
+        "mEmList": [
+          69716
+        ]
+      },
+      {
+        "mEnemyGroupId": 124,
+        "mMsgIndex": 124,
+        "mEmList": [
+          69717
+        ]
+      },
+      {
+        "mEnemyGroupId": 125,
+        "mMsgIndex": 125,
+        "mEmList": [
+          69718
+        ]
+      },
+      {
+        "mEnemyGroupId": 126,
+        "mMsgIndex": 126,
+        "mEmList": [
+          69719
+        ]
+      },
+      {
+        "mEnemyGroupId": 127,
+        "mMsgIndex": 127,
+        "mEmList": []
+      },
+      {
+        "mEnemyGroupId": 128,
+        "mMsgIndex": 128,
+        "mEmList": [
+          69888
+        ]
+      },
+      {
+        "mEnemyGroupId": 129,
+        "mMsgIndex": 129,
+        "mEmList": [
+          69889
+        ]
+      },
+      {
+        "mEnemyGroupId": 130,
+        "mMsgIndex": 130,
+        "mEmList": [
+          69890
+        ]
+      },
+      {
+        "mEnemyGroupId": 131,
+        "mMsgIndex": 131,
+        "mEmList": [
+          69904
+        ]
+      },
+      {
+        "mEnemyGroupId": 132,
+        "mMsgIndex": 132,
+        "mEmList": [
+          69905
+        ]
+      },
+      {
+        "mEnemyGroupId": 133,
+        "mMsgIndex": 133,
+        "mEmList": [
+          69906
+        ]
+      },
+      {
+        "mEnemyGroupId": 134,
+        "mMsgIndex": 134,
+        "mEmList": [
+          69920
+        ]
+      },
+      {
+        "mEnemyGroupId": 135,
+        "mMsgIndex": 135,
+        "mEmList": []
+      },
+      {
+        "mEnemyGroupId": 136,
+        "mMsgIndex": 136,
+        "mEmList": [
+          69633
+        ]
+      },
+      {
+        "mEnemyGroupId": 137,
+        "mMsgIndex": 137,
+        "mEmList": [
+          69634
+        ]
+      },
+      {
+        "mEnemyGroupId": 138,
+        "mMsgIndex": 138,
+        "mEmList": [
+          69635
+        ]
+      },
+      {
+        "mEnemyGroupId": 139,
+        "mMsgIndex": 139,
+        "mEmList": [
+          69636
+        ]
+      },
+      {
+        "mEnemyGroupId": 140,
+        "mMsgIndex": 140,
+        "mEmList": [
+          69637
+        ]
+      },
+      {
+        "mEnemyGroupId": 141,
+        "mMsgIndex": 141,
+        "mEmList": [
+          69638
+        ]
+      },
+      {
+        "mEnemyGroupId": 142,
+        "mMsgIndex": 142,
+        "mEmList": [
+          69649
+        ]
+      },
+      {
+        "mEnemyGroupId": 143,
+        "mMsgIndex": 143,
+        "mEmList": [
+          69650
+        ]
+      },
+      {
+        "mEnemyGroupId": 144,
+        "mMsgIndex": 144,
+        "mEmList": [
+          69651
+        ]
+      },
+      {
+        "mEnemyGroupId": 145,
+        "mMsgIndex": 145,
+        "mEmList": [
+          69652
+        ]
+      },
+      {
+        "mEnemyGroupId": 146,
+        "mMsgIndex": 146,
+        "mEmList": [
+          69653
+        ]
+      },
+      {
+        "mEnemyGroupId": 147,
+        "mMsgIndex": 147,
+        "mEmList": [
+          69654
+        ]
+      },
+      {
+        "mEnemyGroupId": 148,
+        "mMsgIndex": 148,
+        "mEmList": [
+          69666
+        ]
+      },
+      {
+        "mEnemyGroupId": 149,
+        "mMsgIndex": 149,
+        "mEmList": [
+          69667
+        ]
+      },
+      {
+        "mEnemyGroupId": 150,
+        "mMsgIndex": 150,
+        "mEmList": [
+          69668
+        ]
+      },
+      {
+        "mEnemyGroupId": 151,
+        "mMsgIndex": 151,
+        "mEmList": [
+          69669
+        ]
+      },
+      {
+        "mEnemyGroupId": 152,
+        "mMsgIndex": 152,
+        "mEmList": [
+          69670
+        ]
+      },
+      {
+        "mEnemyGroupId": 153,
+        "mMsgIndex": 153,
+        "mEmList": [
+          69671
+        ]
+      },
+      {
+        "mEnemyGroupId": 154,
+        "mMsgIndex": 154,
+        "mEmList": [
+          66310
+        ]
+      },
+      {
+        "mEnemyGroupId": 155,
+        "mMsgIndex": 155,
+        "mEmList": [
+          88065
+        ]
+      },
+      {
+        "mEnemyGroupId": 156,
+        "mMsgIndex": 156,
+        "mEmList": [
+          88066
+        ]
+      },
+      {
+        "mEnemyGroupId": 157,
+        "mMsgIndex": 157,
+        "mEmList": [
+          88081
+        ]
+      },
+      {
+        "mEnemyGroupId": 158,
+        "mMsgIndex": 158,
+        "mEmList": [
+          88082
+        ]
+      },
+      {
+        "mEnemyGroupId": 159,
+        "mMsgIndex": 159,
+        "mEmList": [
+          70144
+        ]
+      },
+      {
+        "mEnemyGroupId": 160,
+        "mMsgIndex": 160,
+        "mEmList": [
+          69984
+        ]
+      },
+      {
+        "mEnemyGroupId": 161,
+        "mMsgIndex": 161,
+        "mEmList": [
+          69968
+        ]
+      },
+      {
+        "mEnemyGroupId": 162,
+        "mMsgIndex": 162,
+        "mEmList": [
+          69952
+        ]
+      },
+      {
+        "mEnemyGroupId": 163,
+        "mMsgIndex": 163,
+        "mEmList": [
+          69938
+        ]
+      },
+      {
+        "mEnemyGroupId": 164,
+        "mMsgIndex": 164,
+        "mEmList": [
+          69937
+        ]
+      },
+      {
+        "mEnemyGroupId": 165,
+        "mMsgIndex": 165,
+        "mEmList": [
+          69936
+        ]
+      },
+      {
+        "mEnemyGroupId": 166,
+        "mMsgIndex": 166,
+        "mEmList": [
+          69925
+        ]
+      },
+      {
+        "mEnemyGroupId": 167,
+        "mMsgIndex": 167,
+        "mEmList": [
+          69924
+        ]
+      },
+      {
+        "mEnemyGroupId": 168,
+        "mMsgIndex": 168,
+        "mEmList": [
+          69923
+        ]
+      },
+      {
+        "mEnemyGroupId": 169,
+        "mMsgIndex": 169,
+        "mEmList": [
+          69922
+        ]
+      },
+      {
+        "mEnemyGroupId": 170,
+        "mMsgIndex": 170,
+        "mEmList": [
+          87301
+        ]
+      },
+      {
+        "mEnemyGroupId": 171,
+        "mMsgIndex": 171,
+        "mEmList": [
+          66641
+        ]
+      },
+      {
+        "mEnemyGroupId": 172,
+        "mMsgIndex": 172,
+        "mEmList": [
+          99842,
+          99844
+        ]
+      },
+      {
+        "mEnemyGroupId": 173,
+        "mMsgIndex": 173,
+        "mEmList": [
+          196865
+        ]
+      },
+      {
+        "mEnemyGroupId": 174,
+        "mMsgIndex": 174,
+        "mEmList": [
+          196864
+        ]
+      },
+      {
+        "mEnemyGroupId": 175,
+        "mMsgIndex": 175,
+        "mEmList": [
+          69664
+        ]
+      },
+      {
+        "mEnemyGroupId": 179,
+        "mMsgIndex": 176,
+        "mEmList": [
+          69699
+        ]
+      },
+      {
+        "mEnemyGroupId": 292,
+        "mMsgIndex": 177,
+        "mEmList": [
+          65872
+        ]
+      },
+      {
+        "mEnemyGroupId": 181,
+        "mMsgIndex": 178,
+        "mEmList": [
+          65877
+        ]
+      },
+      {
+        "mEnemyGroupId": 182,
+        "mMsgIndex": 179,
+        "mEmList": [
+          65888
+        ]
+      },
+      {
+        "mEnemyGroupId": 184,
+        "mMsgIndex": 180,
+        "mEmList": [
+          66051
+        ]
+      },
+      {
+        "mEnemyGroupId": 185,
+        "mMsgIndex": 181,
+        "mEmList": [
+          66057
+        ]
+      },
+      {
+        "mEnemyGroupId": 186,
+        "mMsgIndex": 182,
+        "mEmList": [
+          66064
+        ]
+      },
+      {
+        "mEnemyGroupId": 187,
+        "mMsgIndex": 183,
+        "mEmList": [
+          66065
+        ]
+      },
+      {
+        "mEnemyGroupId": 188,
+        "mMsgIndex": 184,
+        "mEmList": [
+          66080
+        ]
+      },
+      {
+        "mEnemyGroupId": 189,
+        "mMsgIndex": 185,
+        "mEmList": [
+          66311
+        ]
+      },
+      {
+        "mEnemyGroupId": 190,
+        "mMsgIndex": 186,
+        "mEmList": [
+          66324
+        ]
+      },
+      {
+        "mEnemyGroupId": 191,
+        "mMsgIndex": 187,
+        "mEmList": [
+          66325
+        ]
+      },
+      {
+        "mEnemyGroupId": 192,
+        "mMsgIndex": 188,
+        "mEmList": [
+          66326
+        ]
+      },
+      {
+        "mEnemyGroupId": 193,
+        "mMsgIndex": 189,
+        "mEmList": [
+          66327
+        ]
+      },
+      {
+        "mEnemyGroupId": 194,
+        "mMsgIndex": 190,
+        "mEmList": [
+          66328
+        ]
+      },
+      {
+        "mEnemyGroupId": 195,
+        "mMsgIndex": 191,
+        "mEmList": [
+          66336
+        ]
+      },
+      {
+        "mEnemyGroupId": 196,
+        "mMsgIndex": 192,
+        "mEmList": [
+          66337
+        ]
+      },
+      {
+        "mEnemyGroupId": 197,
+        "mMsgIndex": 193,
+        "mEmList": [
+          66338
+        ]
+      },
+      {
+        "mEnemyGroupId": 198,
+        "mMsgIndex": 194,
+        "mEmList": [
+          66339
+        ]
+      },
+      {
+        "mEnemyGroupId": 199,
+        "mMsgIndex": 195,
+        "mEmList": [
+          66340
+        ]
+      },
+      {
+        "mEnemyGroupId": 200,
+        "mMsgIndex": 196,
+        "mEmList": [
+          66657
+        ]
+      },
+      {
+        "mEnemyGroupId": 201,
+        "mMsgIndex": 197,
+        "mEmList": [
+          70912
+        ]
+      },
+      {
+        "mEnemyGroupId": 202,
+        "mMsgIndex": 198,
+        "mEmList": [
+          66824
+        ]
+      },
+      {
+        "mEnemyGroupId": 203,
+        "mMsgIndex": 199,
+        "mEmList": [
+          66835
+        ]
+      },
+      {
+        "mEnemyGroupId": 204,
+        "mMsgIndex": 200,
+        "mEmList": [
+          66836
+        ]
+      },
+      {
+        "mEnemyGroupId": 205,
+        "mMsgIndex": 201,
+        "mEmList": [
+          66837
+        ]
+      },
+      {
+        "mEnemyGroupId": 206,
+        "mMsgIndex": 202,
+        "mEmList": [
+          66838
+        ]
+      },
+      {
+        "mEnemyGroupId": 207,
+        "mMsgIndex": 203,
+        "mEmList": [
+          66839
+        ]
+      },
+      {
+        "mEnemyGroupId": 208,
+        "mMsgIndex": 204,
+        "mEmList": [
+          66840
+        ]
+      },
+      {
+        "mEnemyGroupId": 209,
+        "mMsgIndex": 205,
+        "mEmList": [
+          66841
+        ]
+      },
+      {
+        "mEnemyGroupId": 210,
+        "mMsgIndex": 206,
+        "mEmList": [
+          66848
+        ]
+      },
+      {
+        "mEnemyGroupId": 211,
+        "mMsgIndex": 207,
+        "mEmList": [
+          67075
+        ]
+      },
+      {
+        "mEnemyGroupId": 212,
+        "mMsgIndex": 208,
+        "mEmList": [
+          67077
+        ]
+      },
+      {
+        "mEnemyGroupId": 213,
+        "mMsgIndex": 209,
+        "mEmList": [
+          67089
+        ]
+      },
+      {
+        "mEnemyGroupId": 214,
+        "mMsgIndex": 210,
+        "mEmList": [
+          67088
+        ]
+      },
+      {
+        "mEnemyGroupId": 215,
+        "mMsgIndex": 211,
+        "mEmList": [
+          67090
+        ]
+      },
+      {
+        "mEnemyGroupId": 216,
+        "mMsgIndex": 212,
+        "mEmList": [
+          67092
+        ]
+      },
+      {
+        "mEnemyGroupId": 217,
+        "mMsgIndex": 213,
+        "mEmList": [
+          67616,
+          67617
+        ]
+      },
+      {
+        "mEnemyGroupId": 219,
+        "mMsgIndex": 214,
+        "mEmList": [
+          67844
+        ]
+      },
+      {
+        "mEnemyGroupId": 220,
+        "mMsgIndex": 215,
+        "mEmList": [
+          67845
+        ]
+      },
+      {
+        "mEnemyGroupId": 221,
+        "mMsgIndex": 216,
+        "mEmList": [
+          67846
+        ]
+      },
+      {
+        "mEnemyGroupId": 222,
+        "mMsgIndex": 217,
+        "mEmList": [
+          67847
+        ]
+      },
+      {
+        "mEnemyGroupId": 223,
+        "mMsgIndex": 218,
+        "mEmList": [
+          67848
+        ]
+      },
+      {
+        "mEnemyGroupId": 224,
+        "mMsgIndex": 219,
+        "mEmList": [
+          67849
+        ]
+      },
+      {
+        "mEnemyGroupId": 225,
+        "mMsgIndex": 220,
+        "mEmList": [
+          69728
+        ]
+      },
+      {
+        "mEnemyGroupId": 226,
+        "mMsgIndex": 221,
+        "mEmList": [
+          69729
+        ]
+      },
+      {
+        "mEnemyGroupId": 227,
+        "mMsgIndex": 222,
+        "mEmList": [
+          69730
+        ]
+      },
+      {
+        "mEnemyGroupId": 228,
+        "mMsgIndex": 223,
+        "mEmList": [
+          69731
+        ]
+      },
+      {
+        "mEnemyGroupId": 229,
+        "mMsgIndex": 224,
+        "mEmList": [
+          69732
+        ]
+      },
+      {
+        "mEnemyGroupId": 230,
+        "mMsgIndex": 225,
+        "mEmList": [
+          69734
+        ]
+      },
+      {
+        "mEnemyGroupId": 231,
+        "mMsgIndex": 226,
+        "mEmList": [
+          69733
+        ]
+      },
+      {
+        "mEnemyGroupId": 232,
+        "mMsgIndex": 227,
+        "mEmList": [
+          69735
+        ]
+      },
+      {
+        "mEnemyGroupId": 235,
+        "mMsgIndex": 228,
+        "mEmList": [
+          70160,
+          70161
+        ]
+      },
+      {
+        "mEnemyGroupId": 237,
+        "mMsgIndex": 229,
+        "mEmList": [
+          70400,
+          70401
+        ]
+      },
+      {
+        "mEnemyGroupId": 239,
+        "mMsgIndex": 230,
+        "mEmList": [
+          86032,
+          458832,
+          458833
+        ]
+      },
+      {
+        "mEnemyGroupId": 240,
+        "mMsgIndex": 231,
+        "mEmList": [
+          86034
+        ]
+      },
+      {
+        "mEnemyGroupId": 241,
+        "mMsgIndex": 232,
+        "mEmList": [
+          86039
+        ]
+      },
+      {
+        "mEnemyGroupId": 242,
+        "mMsgIndex": 233,
+        "mEmList": [
+          86544,
+          460848
+        ]
+      },
+      {
+        "mEnemyGroupId": 244,
+        "mMsgIndex": 234,
+        "mEmList": [
+          86529,
+          460832
+        ]
+      },
+      {
+        "mEnemyGroupId": 245,
+        "mMsgIndex": 235,
+        "mEmList": [
+          86800
+        ]
+      },
+      {
+        "mEnemyGroupId": 246,
+        "mMsgIndex": 236,
+        "mEmList": [
+          86790
+        ]
+      },
+      {
+        "mEnemyGroupId": 247,
+        "mMsgIndex": 237,
+        "mEmList": [
+          87041
+        ]
+      },
+      {
+        "mEnemyGroupId": 248,
+        "mMsgIndex": 238,
+        "mEmList": [
+          87040,
+          526080
+        ]
+      },
+      {
+        "mEnemyGroupId": 249,
+        "mMsgIndex": 239,
+        "mEmList": [
+          70656
+        ]
+      },
+      {
+        "mEnemyGroupId": 250,
+        "mMsgIndex": 240,
+        "mEmList": [
+          87302,
+          459280,
+          459281
+        ]
+      },
+      {
+        "mEnemyGroupId": 251,
+        "mMsgIndex": 241,
+        "mEmList": [
+          87568
+        ]
+      },
+      {
+        "mEnemyGroupId": 252,
+        "mMsgIndex": 242,
+        "mEmList": [
+          87584
+        ]
+      },
+      {
+        "mEnemyGroupId": 253,
+        "mMsgIndex": 243,
+        "mEmList": [
+          87814
+        ]
+      },
+      {
+        "mEnemyGroupId": 254,
+        "mMsgIndex": 244,
+        "mEmList": [
+          87826
+        ]
+      },
+      {
+        "mEnemyGroupId": 255,
+        "mMsgIndex": 245,
+        "mEmList": [
+          87831
+        ]
+      },
+      {
+        "mEnemyGroupId": 257,
+        "mMsgIndex": 246,
+        "mEmList": [
+          88083
+        ]
+      },
+      {
+        "mEnemyGroupId": 258,
+        "mMsgIndex": 247,
+        "mEmList": [
+          87840
+        ]
+      },
+      {
+        "mEnemyGroupId": 259,
+        "mMsgIndex": 248,
+        "mEmList": [
+          88145
+        ]
+      },
+      {
+        "mEnemyGroupId": 260,
+        "mMsgIndex": 249,
+        "mEmList": [
+          88320
+        ]
+      },
+      {
+        "mEnemyGroupId": 261,
+        "mMsgIndex": 250,
+        "mEmList": [
+          88336
+        ]
+      },
+      {
+        "mEnemyGroupId": 264,
+        "mMsgIndex": 251,
+        "mEmList": [
+          102400,
+          102401
+        ]
+      },
+      {
+        "mEnemyGroupId": 266,
+        "mMsgIndex": 252,
+        "mEmList": [
+          102656
+        ]
+      },
+      {
+        "mEnemyGroupId": 267,
+        "mMsgIndex": 253,
+        "mEmList": [
+          102912,
+          102913
+        ]
+      },
+      {
+        "mEnemyGroupId": 269,
+        "mMsgIndex": 254,
+        "mEmList": [
+          103168,
+          103169
+        ]
+      },
+      {
+        "mEnemyGroupId": 271,
+        "mMsgIndex": 255,
+        "mEmList": [
+          132099
+        ]
+      },
+      {
+        "mEnemyGroupId": 272,
+        "mMsgIndex": 256,
+        "mEmList": [
+          132609,
+          463632
+        ]
+      },
+      {
+        "mEnemyGroupId": 274,
+        "mMsgIndex": 257,
+        "mEmList": [
+          132864,
+          525569,
+          525570,
+          1048836,
+          132865
+        ]
+      },
+      {
+        "mEnemyGroupId": 275,
+        "mMsgIndex": 258,
+        "mEmList": [
+          135171
+        ]
+      },
+      {
+        "mEnemyGroupId": 276,
+        "mMsgIndex": 259,
+        "mEmList": [
+          139264,
+          525312,
+          1048837
+        ]
+      },
+      {
+        "mEnemyGroupId": 277,
+        "mMsgIndex": 260,
+        "mEmList": [
+          66608
+        ]
+      },
+      {
+        "mEnemyGroupId": 278,
+        "mMsgIndex": 261,
+        "mEmList": [
+          65889
+        ]
+      },
+      {
+        "mEnemyGroupId": 279,
+        "mMsgIndex": 262,
+        "mEmList": [
+          65890
+        ]
+      },
+      {
+        "mEnemyGroupId": 280,
+        "mMsgIndex": 263,
+        "mEmList": [
+          86066,
+          460064
+        ]
+      },
+      {
+        "mEnemyGroupId": 281,
+        "mMsgIndex": 264,
+        "mEmList": [
+          86816,
+          460320
+        ]
+      },
+      {
+        "mEnemyGroupId": 282,
+        "mMsgIndex": 265,
+        "mEmList": [
+          86817,
+          460352,
+          460353
+        ]
+      },
+      {
+        "mEnemyGroupId": 283,
+        "mMsgIndex": 266,
+        "mEmList": [
+          70672,
+          70673
+        ]
+      },
+      {
+        "mEnemyGroupId": 284,
+        "mMsgIndex": 267,
+        "mEmList": [
+          88084
+        ]
+      },
+      {
+        "mEnemyGroupId": 285,
+        "mMsgIndex": 268,
+        "mEmList": [
+          88085
+        ]
+      },
+      {
+        "mEnemyGroupId": 286,
+        "mMsgIndex": 269,
+        "mEmList": [
+          87841,
+          525824
+        ]
+      },
+      {
+        "mEnemyGroupId": 287,
+        "mMsgIndex": 270,
+        "mEmList": [
+          88352
+        ]
+      },
+      {
+        "mEnemyGroupId": 288,
+        "mMsgIndex": 271,
+        "mEmList": [
+          65873
+        ]
+      },
+      {
+        "mEnemyGroupId": 289,
+        "mMsgIndex": 272,
+        "mEmList": [
+          65874
+        ]
+      },
+      {
+        "mEnemyGroupId": 290,
+        "mMsgIndex": 273,
+        "mEmList": [
+          65875
+        ]
+      },
+      {
+        "mEnemyGroupId": 291,
+        "mMsgIndex": 274,
+        "mEmList": [
+          65904,
+          65905,
+          65906
+        ]
+      },
+      {
+        "mEnemyGroupId": 294,
+        "mMsgIndex": 275,
+        "mEmList": [
+          65936
+        ]
+      },
+      {
+        "mEnemyGroupId": 295,
+        "mMsgIndex": 276,
+        "mEmList": [
+          65937
+        ]
+      },
+      {
+        "mEnemyGroupId": 296,
+        "mMsgIndex": 277,
+        "mEmList": [
+          65938
+        ]
+      },
+      {
+        "mEnemyGroupId": 297,
+        "mMsgIndex": 278,
+        "mEmList": [
+          65941
+        ]
+      },
+      {
+        "mEnemyGroupId": 298,
+        "mMsgIndex": 279,
+        "mEmList": [
+          544777
+        ]
+      },
+      {
+        "mEnemyGroupId": 299,
+        "mMsgIndex": 280,
+        "mEmList": [
+          67857
+        ]
+      },
+      {
+        "mEnemyGroupId": 300,
+        "mMsgIndex": 281,
+        "mEmList": [
+          67872
+        ]
+      },
+      {
+        "mEnemyGroupId": 301,
+        "mMsgIndex": 282,
+        "mEmList": [
+          69744
+        ]
+      },
+      {
+        "mEnemyGroupId": 302,
+        "mMsgIndex": 283,
+        "mEmList": [
+          69745
+        ]
+      },
+      {
+        "mEnemyGroupId": 303,
+        "mMsgIndex": 284,
+        "mEmList": [
+          69746
+        ]
+      },
+      {
+        "mEnemyGroupId": 304,
+        "mMsgIndex": 285,
+        "mEmList": [
+          69747
+        ]
+      },
+      {
+        "mEnemyGroupId": 305,
+        "mMsgIndex": 286,
+        "mEmList": [
+          69748
+        ]
+      },
+      {
+        "mEnemyGroupId": 306,
+        "mMsgIndex": 287,
+        "mEmList": [
+          69749
+        ]
+      },
+      {
+        "mEnemyGroupId": 307,
+        "mMsgIndex": 288,
+        "mEmList": [
+          69750
+        ]
+      },
+      {
+        "mEnemyGroupId": 308,
+        "mMsgIndex": 289,
+        "mEmList": [
+          66609
+        ]
+      },
+      {
+        "mEnemyGroupId": 309,
+        "mMsgIndex": 290,
+        "mEmList": [
+          87303
+        ]
+      },
+      {
+        "mEnemyGroupId": 310,
+        "mMsgIndex": 291,
+        "mEmList": [
+          196868
+        ]
+      },
+      {
+        "mEnemyGroupId": 311,
+        "mMsgIndex": 292,
+        "mEmList": [
+          196869
+        ]
+      },
+      {
+        "mEnemyGroupId": 312,
+        "mMsgIndex": 293,
+        "mEmList": [
+          66864
+        ]
+      },
+      {
+        "mEnemyGroupId": 313,
+        "mMsgIndex": 294,
+        "mEmList": [
+          525568,
+          525571
+        ]
+      },
+      {
+        "mEnemyGroupId": 314,
+        "mMsgIndex": 295,
+        "mEmList": [
+          65824
+        ]
+      },
+      {
+        "mEnemyGroupId": 315,
+        "mMsgIndex": 296,
+        "mEmList": [
+          65825
+        ]
+      },
+      {
+        "mEnemyGroupId": 316,
+        "mMsgIndex": 297,
+        "mEmList": [
+          65827
+        ]
+      },
+      {
+        "mEnemyGroupId": 317,
+        "mMsgIndex": 298,
+        "mEmList": [
+          65840,
+          65841
+        ]
+      },
+      {
+        "mEnemyGroupId": 318,
+        "mMsgIndex": 299,
+        "mEmList": [
+          65856
+        ]
+      },
+      {
+        "mEnemyGroupId": 319,
+        "mMsgIndex": 300,
+        "mEmList": [
+          65857
+        ]
+      },
+      {
+        "mEnemyGroupId": 320,
+        "mMsgIndex": 301,
+        "mEmList": [
+          66050
+        ]
+      },
+      {
+        "mEnemyGroupId": 321,
+        "mMsgIndex": 302,
+        "mEmList": [
+          66066
+        ]
+      },
+      {
+        "mEnemyGroupId": 322,
+        "mMsgIndex": 303,
+        "mEmList": [
+          66081
+        ]
+      },
+      {
+        "mEnemyGroupId": 323,
+        "mMsgIndex": 304,
+        "mEmList": [
+          66096
+        ]
+      },
+      {
+        "mEnemyGroupId": 324,
+        "mMsgIndex": 305,
+        "mEmList": [
+          66307
+        ]
+      },
+      {
+        "mEnemyGroupId": 325,
+        "mMsgIndex": 306,
+        "mEmList": [
+          66592
+        ]
+      },
+      {
+        "mEnemyGroupId": 326,
+        "mMsgIndex": 307,
+        "mEmList": [
+          66593
+        ]
+      },
+      {
+        "mEnemyGroupId": 327,
+        "mMsgIndex": 308,
+        "mEmList": [
+          66672
+        ]
+      },
+      {
+        "mEnemyGroupId": 328,
+        "mMsgIndex": 309,
+        "mEmList": [
+          66673
+        ]
+      },
+      {
+        "mEnemyGroupId": 329,
+        "mMsgIndex": 310,
+        "mEmList": [
+          67080,
+          480000
+        ]
+      },
+      {
+        "mEnemyGroupId": 331,
+        "mMsgIndex": 311,
+        "mEmList": [
+          67861
+        ]
+      },
+      {
+        "mEnemyGroupId": 332,
+        "mMsgIndex": 312,
+        "mEmList": [
+          70000,
+          70001,
+          70002
+        ]
+      },
+      {
+        "mEnemyGroupId": 333,
+        "mMsgIndex": 313,
+        "mEmList": [
+          70402
+        ]
+      },
+      {
+        "mEnemyGroupId": 335,
+        "mMsgIndex": 314,
+        "mEmList": [
+          86067
+        ]
+      },
+      {
+        "mEnemyGroupId": 336,
+        "mMsgIndex": 315,
+        "mEmList": [
+          86082
+        ]
+      },
+      {
+        "mEnemyGroupId": 337,
+        "mMsgIndex": 316,
+        "mEmList": [
+          86096
+        ]
+      },
+      {
+        "mEnemyGroupId": 338,
+        "mMsgIndex": 317,
+        "mEmList": [
+          86112
+        ]
+      },
+      {
+        "mEnemyGroupId": 339,
+        "mMsgIndex": 318,
+        "mEmList": [
+          86532
+        ]
+      },
+      {
+        "mEnemyGroupId": 340,
+        "mMsgIndex": 319,
+        "mEmList": [
+          86545
+        ]
+      },
+      {
+        "mEnemyGroupId": 341,
+        "mMsgIndex": 320,
+        "mEmList": [
+          86560
+        ]
+      },
+      {
+        "mEnemyGroupId": 342,
+        "mMsgIndex": 321,
+        "mEmList": [
+          86832
+        ]
+      },
+      {
+        "mEnemyGroupId": 344,
+        "mMsgIndex": 322,
+        "mEmList": [
+          87304
+        ]
+      },
+      {
+        "mEnemyGroupId": 345,
+        "mMsgIndex": 323,
+        "mEmList": [
+          87305
+        ]
+      },
+      {
+        "mEnemyGroupId": 346,
+        "mMsgIndex": 324,
+        "mEmList": [
+          87312
+        ]
+      },
+      {
+        "mEnemyGroupId": 347,
+        "mMsgIndex": 325,
+        "mEmList": [
+          87585
+        ]
+      },
+      {
+        "mEnemyGroupId": 348,
+        "mMsgIndex": 326,
+        "mEmList": [
+          87586
+        ]
+      },
+      {
+        "mEnemyGroupId": 349,
+        "mMsgIndex": 327,
+        "mEmList": [
+          87832
+        ]
+      },
+      {
+        "mEnemyGroupId": 350,
+        "mMsgIndex": 328,
+        "mEmList": [
+          87843
+        ]
+      },
+      {
+        "mEnemyGroupId": 351,
+        "mMsgIndex": 329,
+        "mEmList": [
+          87856
+        ]
+      },
+      {
+        "mEnemyGroupId": 352,
+        "mMsgIndex": 330,
+        "mEmList": [
+          88097
+        ]
+      },
+      {
+        "mEnemyGroupId": 353,
+        "mMsgIndex": 331,
+        "mEmList": [
+          88102
+        ]
+      },
+      {
+        "mEnemyGroupId": 354,
+        "mMsgIndex": 332,
+        "mEmList": [
+          88113,
+          88114,
+          88115
+        ]
+      },
+      {
+        "mEnemyGroupId": 355,
+        "mMsgIndex": 333,
+        "mEmList": [
+          88121
+        ]
+      },
+      {
+        "mEnemyGroupId": 356,
+        "mMsgIndex": 334,
+        "mEmList": [
+          88160,
+          463441
+        ]
+      },
+      {
+        "mEnemyGroupId": 357,
+        "mMsgIndex": 335,
+        "mEmList": [
+          88161,
+          463442
+        ]
+      },
+      {
+        "mEnemyGroupId": 358,
+        "mMsgIndex": 336,
+        "mEmList": [
+          88162
+        ]
+      },
+      {
+        "mEnemyGroupId": 359,
+        "mMsgIndex": 337,
+        "mEmList": [
+          88163,
+          463440
+        ]
+      },
+      {
+        "mEnemyGroupId": 360,
+        "mMsgIndex": 338,
+        "mEmList": [
+          88176
+        ]
+      },
+      {
+        "mEnemyGroupId": 361,
+        "mMsgIndex": 339,
+        "mEmList": [
+          88368
+        ]
+      },
+      {
+        "mEnemyGroupId": 362,
+        "mMsgIndex": 340,
+        "mEmList": [
+          132610,
+          463633,
+          526592,
+          526593
+        ]
+      },
+      {
+        "mEnemyGroupId": 363,
+        "mMsgIndex": 341,
+        "mEmList": [
+          133123,
+          133124
+        ]
+      },
+      {
+        "mEnemyGroupId": 364,
+        "mMsgIndex": 342,
+        "mEmList": [
+          135172
+        ]
+      },
+      {
+        "mEnemyGroupId": 365,
+        "mMsgIndex": 343,
+        "mEmList": [
+          143360,
+          480257
+        ]
+      },
+      {
+        "mEnemyGroupId": 366,
+        "mMsgIndex": 344,
+        "mEmList": [
+          88098
+        ]
+      },
+      {
+        "mEnemyGroupId": 367,
+        "mMsgIndex": 345,
+        "mEmList": [
+          88099
+        ]
+      },
+      {
+        "mEnemyGroupId": 368,
+        "mMsgIndex": 346,
+        "mEmList": [
+          88100
+        ]
+      },
+      {
+        "mEnemyGroupId": 369,
+        "mMsgIndex": 347,
+        "mEmList": [
+          65828
+        ]
+      },
+      {
+        "mEnemyGroupId": 371,
+        "mMsgIndex": 348,
+        "mEmList": [
+          66624
+        ]
+      },
+      {
+        "mEnemyGroupId": 372,
+        "mMsgIndex": 349,
+        "mEmList": [
+          132614
+        ]
+      },
+      {
+        "mEnemyGroupId": 373,
+        "mMsgIndex": 350,
+        "mEmList": [
+          132100
+        ]
+      },
+      {
+        "mEnemyGroupId": 380,
+        "mMsgIndex": 351,
+        "mEmList": [
+          70003
+        ]
+      },
+      {
+        "mEnemyGroupId": 381,
+        "mMsgIndex": 352,
+        "mEmList": [
+          87046
+        ]
+      },
+      {
+        "mEnemyGroupId": 382,
+        "mMsgIndex": 353,
+        "mEmList": [
+          70674,
+          70675
+        ]
+      },
+      {
+        "mEnemyGroupId": 383,
+        "mMsgIndex": 354,
+        "mEmList": [
+          196870
+        ]
+      },
+      {
+        "mEnemyGroupId": 384,
+        "mMsgIndex": 355,
+        "mEmList": [
+          196871,
+          196872,
+          196873
+        ]
+      },
+      {
+        "mEnemyGroupId": 385,
+        "mMsgIndex": 356,
+        "mEmList": [
+          196880
+        ]
+      },
+      {
+        "mEnemyGroupId": 386,
+        "mMsgIndex": 357,
+        "mEmList": [
+          69760,
+          69761,
+          69762,
+          69763
+        ]
+      },
+      {
+        "mEnemyGroupId": 390,
+        "mMsgIndex": 358,
+        "mEmList": [
+          495616
+        ]
+      },
+      {
+        "mEnemyGroupId": 391,
+        "mMsgIndex": 359,
+        "mEmList": [
+          88101
+        ]
+      },
+      {
+        "mEnemyGroupId": 392,
+        "mMsgIndex": 360,
+        "mEmList": [
+          87555
+        ]
+      },
+      {
+        "mEnemyGroupId": 393,
+        "mMsgIndex": 361,
+        "mEmList": [
+          480256
+        ]
+      },
+      {
+        "mEnemyGroupId": 394,
+        "mMsgIndex": 362,
+        "mEmList": [
+          86576,
+          526336
+        ]
+      },
+      {
+        "mEnemyGroupId": 395,
+        "mMsgIndex": 363,
+        "mEmList": [
+          196881,
+          487424,
+          526338
+        ]
+      },
+      {
+        "mEnemyGroupId": 396,
+        "mMsgIndex": 364,
+        "mEmList": [
+          70145,
+          526337
+        ]
+      },
+      {
+        "mEnemyGroupId": 397,
+        "mMsgIndex": 365,
+        "mEmList": [
+          86098
+        ]
+      },
+      {
+        "mEnemyGroupId": 398,
+        "mMsgIndex": 366,
+        "mEmList": [
+          88117,
+          88118,
+          88119
+        ]
+      },
+      {
+        "mEnemyGroupId": 399,
+        "mMsgIndex": 367,
+        "mEmList": [
+          88120
+        ]
+      },
+      {
+        "mEnemyGroupId": 400,
+        "mMsgIndex": 368,
+        "mEmList": [
+          88370
+        ]
+      },
+      {
+        "mEnemyGroupId": 401,
+        "mMsgIndex": 369,
+        "mEmList": [
+          66688
+        ]
+      },
+      {
+        "mEnemyGroupId": 402,
+        "mMsgIndex": 370,
+        "mEmList": [
+          66690
+        ]
+      },
+      {
+        "mEnemyGroupId": 403,
+        "mMsgIndex": 371,
+        "mEmList": [
+          87833
+        ]
+      },
+      {
+        "mEnemyGroupId": 404,
+        "mMsgIndex": 372,
+        "mEmList": [
+          86099
+        ]
+      },
+      {
+        "mEnemyGroupId": 405,
+        "mMsgIndex": 373,
+        "mEmList": [
+          67105
+        ]
+      },
+      {
+        "mEnemyGroupId": 406,
+        "mMsgIndex": 374,
+        "mEmList": [
+          132866,
+          525572
+        ]
+      },
+      {
+        "mEnemyGroupId": 407,
+        "mMsgIndex": 375,
+        "mEmList": [
+          87569
+        ]
+      },
+      {
+        "mEnemyGroupId": 408,
+        "mMsgIndex": 376,
+        "mEmList": [
+          86100
+        ]
+      },
+      {
+        "mEnemyGroupId": 409,
+        "mMsgIndex": 377,
+        "mEmList": [
+          66112
+        ]
+      },
+      {
+        "mEnemyGroupId": 410,
+        "mMsgIndex": 378,
+        "mEmList": [
+          147456,
+          528384,
+          528386
+        ]
+      },
+      {
+        "mEnemyGroupId": 411,
+        "mMsgIndex": 379,
+        "mEmList": [
+          69700
+        ]
+      },
+      {
+        "mEnemyGroupId": 412,
+        "mMsgIndex": 380,
+        "mEmList": [
+          88146
+        ]
+      },
+      {
+        "mEnemyGroupId": 413,
+        "mMsgIndex": 381,
+        "mEmList": [
+          87587
+        ]
+      },
+      {
+        "mEnemyGroupId": 414,
+        "mMsgIndex": 382,
+        "mEmList": [
+          612353
+        ]
+      },
+      {
+        "mEnemyGroupId": 415,
+        "mMsgIndex": 383,
+        "mEmList": [
+          612354
+        ]
+      },
+      {
+        "mEnemyGroupId": 416,
+        "mMsgIndex": 384,
+        "mEmList": [
+          612355
+        ]
+      },
+      {
+        "mEnemyGroupId": 418,
+        "mMsgIndex": 385,
+        "mEmList": [
+          196882,
+          196883
+        ]
+      },
+      {
+        "mEnemyGroupId": 419,
+        "mMsgIndex": 386,
+        "mEmList": [
+          196884
+        ]
+      },
+      {
+        "mEnemyGroupId": 420,
+        "mMsgIndex": 387,
+        "mEmList": [
+          196885
+        ]
+      },
+      {
+        "mEnemyGroupId": 421,
+        "mMsgIndex": 388,
+        "mEmList": [
+          88353
+        ]
+      },
+      {
+        "mEnemyGroupId": 422,
+        "mMsgIndex": 389,
+        "mEmList": [
+          147457,
+          528385,
+          528387
+        ]
+      },
+      {
+        "mEnemyGroupId": 423,
+        "mMsgIndex": 390,
+        "mEmList": [
+          463105,
+          463106,
+          147458
+        ]
+      },
+      {
+        "mEnemyGroupId": 424,
+        "mMsgIndex": 391,
+        "mEmList": [
+          196886,
+          528388,
+          528390
+        ]
+      },
+      {
+        "mEnemyGroupId": 425,
+        "mMsgIndex": 392,
+        "mEmList": [
+          524545
+        ]
+      },
+      {
+        "mEnemyGroupId": 426,
+        "mMsgIndex": 393,
+        "mEmList": [
+          196888,
+          525573
+        ]
+      },
+      {
+        "mEnemyGroupId": 427,
+        "mMsgIndex": 394,
+        "mEmList": [
+          196887,
+          528389,
+          528391
+        ]
+      }
+    ],
+    "FilePath": null
+  }
