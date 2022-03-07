@@ -760,7 +760,7 @@ rStageInfo
 
 '''
 
-===  ext: LOT => arcPath: scr\st*\etc\st*_*m*n_s*.lot (x25567) => arcPath: it looks like layouts are an important part of building areas
+===  ext: LOT => arcPath: scr\st*\etc\st*_*m*n_s*.lot (x25567); it looks like layouts are an important part of building areas
 
 [source]
 ----
